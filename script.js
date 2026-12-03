@@ -226,7 +226,7 @@
 
   /* ---------- 9. Chapter rail (2.1) ---------- */
   var SECTIONS = ['hero', 'value-prop', 'experience-band', 'programs', 'why',
-    'curriculum', 'format', 'camp', 'tour', 'social-proof', 'faq', 'final-cta'];
+    'curriculum', 'camp', 'tour', 'social-proof', 'faq', 'final-cta'];
   var railSections = SECTIONS.map(function (s) { return document.querySelector('.' + s); });
   var marker = null, railLinks = [], activeSection = -1;
   (function buildChapterRail() {
@@ -549,3 +549,4 @@
 
   start();
 })();
+
