@@ -2231,15 +2231,15 @@ main { overflow:clip; }
 .btn-light:hover { color:var(--brand-blue); border-color:var(--brand-blue); }
 .hero { position:relative; display:grid; grid-template-columns:minmax(0,1fr) minmax(340px,.95fr); align-items:center; width:min(1440px,calc(100% - 4rem)); min-height:min(780px,calc(100svh - 100px)); margin:1.25rem auto 0; padding:clamp(2.5rem,6vw,6rem); overflow:hidden; isolation:isolate; border-radius:32px; background:var(--brand-blue) url('assets/supergraphic/Supergrafis-03-1440.webp') center/cover no-repeat; }
 .hero::before { position:absolute; inset:0; z-index:-1; content:""; background:linear-gradient(110deg,rgba(1,43,92,.28),transparent 62%); }
-.hero-copy { position:relative; inset:auto; left:auto; bottom:auto; z-index:3; align-self:center; width:100%; max-width:620px; padding-bottom:3rem; }
+.hero-copy { position:relative; inset:auto; left:auto; bottom:auto; z-index:3; align-self:center; width:100%; max-width:620px; padding-bottom:0; }
 .hero-copy .eyebrow { color:var(--brand-yellow); }
-.hero-title { margin:1.35rem 0 1rem; color:#fff; font:700 clamp(2.8rem,4vw,4.5rem)/1.02 'Poppins',sans-serif; letter-spacing:-.055em; }
+.hero-title { margin:0 0 1.5rem; color:#fff; font:700 clamp(3.2rem,5vw,5rem)/.98 'Poppins',sans-serif; letter-spacing:-.055em; }
 .hero-title__l1,.hero-title__l2 { white-space:nowrap; }
 .hero-title__l1,.hero-title__l2 { display:block; }
 .hero-title strong { color:var(--brand-yellow); font-weight:700; }
 .hero-copy .lede { max-width:390px; margin-bottom:1.7rem; color:rgba(255,255,255,.9); }
 .hero-ctas { display:flex; flex-wrap:wrap; gap:.75rem; }
-.hero-ghost-glyph { position:absolute; top:18%; left:1%; z-index:0; width:98%; color:rgba(255,255,255,.12); font:700 clamp(5rem,16vw,15rem)/.8 'Poppins',sans-serif; letter-spacing:-.1em; white-space:nowrap; text-align:center; pointer-events:none; }
+.hero-ghost-glyph { position:absolute; top:24%; left:35%; z-index:0; width:65%; color:rgba(255,255,255,.075); font:700 clamp(4.6rem,10vw,9rem)/.8 'Poppins',sans-serif; letter-spacing:-.1em; white-space:nowrap; text-align:center; pointer-events:none; }
 .hero-portrait { position:absolute; z-index:1; top:auto; left:auto; right:clamp(10%,16vw,22%); bottom:5%; width:clamp(330px,42vw,590px); height:83%; margin:0; display:flex; justify-content:center; align-items:flex-end; transform:none; }
 .hero-portrait__img { position:relative; z-index:1; display:block; width:100%; height:100%; object-fit:contain; object-position:center bottom; filter:drop-shadow(0 18px 28px rgba(1,25,58,.24)); }
 .hero-portrait figcaption { position:absolute; z-index:2; right:-18%; bottom:15%; display:flex; align-items:center; gap:.55rem; padding:.75rem 1rem; border:1px solid rgba(255,255,255,.75); border-radius:999px; background:rgba(255,255,255,.96); color:var(--brand-deep); font-size:.72rem; box-shadow:0 12px 30px rgba(1,25,58,.18); }
