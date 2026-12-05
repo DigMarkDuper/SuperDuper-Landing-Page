@@ -21,6 +21,9 @@ python -m http.server 8765
 # http://localhost:8765
 ```
 
+## Activity photo gallery
+The learning-experience gallery uses Drive thumbnails as a static fallback. On Vercel, `/api/activity-gallery` can refresh the list from the shared folder every 15 minutes. Enable the Google Drive API for a Google Cloud project, create a read-only API key, and add it to the Vercel project as `GOOGLE_DRIVE_API_KEY` (Production and Preview). The folder must be accessible to anyone with the link as a viewer. The key stays server-side. Without the key, the fallback photos remain visible. A plain static host such as GitHub Pages cannot run this API route.
+
 ## Status / TBD (awaiting owner confirmation — nothing fabricated)
 - **Program names:** cards display working titles *Intensive Executive English* / *English Camp · Asrama* — confirm real names
 - **Contact / phone / socials:** footer contact = TBD
