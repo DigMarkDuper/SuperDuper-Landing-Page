@@ -22,7 +22,7 @@ python -m http.server 8765
 ```
 
 ## Activity photo gallery
-The learning-experience gallery uses Drive thumbnails as a static fallback. On Vercel, `/api/activity-gallery` can refresh the list from the shared folder every 15 minutes. Enable the Google Drive API for a Google Cloud project, create a read-only API key, and add it to the Vercel project as `GOOGLE_DRIVE_API_KEY` (Production and Preview). The folder must be accessible to anyone with the link as a viewer. The key stays server-side. Without the key, the fallback photos remain visible. A plain static host such as GitHub Pages cannot run this API route.
+The learning-experience gallery uses Drive thumbnails as a static fallback. On Vercel, `/api/activity-gallery` refreshes the list from the shared folder every 15 minutes using a read-only Google service account. Add the full service-account JSON as the Vercel environment variable `GOOGLE_SERVICE_ACCOUNT_JSON` (Production and Preview). Grant the service account viewer access to the photo folder, or make the folder public. Keep the JSON in Vercel's environment settings; never commit it. Without the secret, the fallback photos remain visible. A plain static host such as GitHub Pages cannot run this API route.
 
 ## Status / TBD (awaiting owner confirmation — nothing fabricated)
 - **Program names:** cards display working titles *Intensive Executive English* / *English Camp · Asrama* — confirm real names
