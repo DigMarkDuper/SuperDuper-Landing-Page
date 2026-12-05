@@ -2289,6 +2289,23 @@ main { overflow:clip; }
 .program-card li { display:flex; align-items:center; gap:.6rem; }
 .program-card li .sd-icon { width:1rem; height:1rem; }
 .program-card__link { display:flex; align-items:center; justify-content:space-between; gap:1rem; width:100%; margin-top:auto; padding-top:1rem; border-top:1px solid currentColor; color:inherit; font-weight:600; text-decoration:none; }
+.admission { padding:clamp(3rem,5vw,4.5rem) 0; background:#fff; }
+.admission-card { position:relative; display:grid; grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr); align-items:center; gap:2rem; min-height:360px; padding:clamp(2rem,5vw,4rem); overflow:hidden; border-radius:28px; background:var(--concept-lilac); }
+.admission-copy { position:relative; z-index:1; max-width:640px; }
+.admission-copy .eyebrow { color:var(--brand-blue); }
+.admission-copy .section-title { margin:.7rem 0; }
+.admission-copy .section-title em { color:var(--brand-blue); font-style:normal; }
+.admission-copy .runner { max-width:520px; margin:0; }
+.admission-steps { display:flex; flex-wrap:wrap; gap:.75rem 1.3rem; margin:1.5rem 0 1.7rem; padding:0; list-style:none; color:var(--brand-deep); font-size:.95rem; font-weight:600; }
+.admission-steps li { display:flex; align-items:center; gap:.45rem; }
+.admission-steps span { color:var(--brand-blue); font-size:.75rem; font-weight:800; letter-spacing:.08em; }
+.admission-copy small { display:block; margin-top:.8rem; color:var(--concept-muted); font-size:.85rem; }
+.admission-art { position:relative; display:grid; place-items:center; min-height:250px; overflow:hidden; border-radius:24px; background:var(--brand-blue); color:#fff; }
+.admission-art__ring { position:absolute; width:260px; aspect-ratio:1; border:1px solid rgba(255,255,255,.35); border-radius:50%; box-shadow:0 0 0 35px rgba(255,255,255,.06),0 0 0 80px rgba(255,255,255,.05); }
+.admission-art__number { position:absolute; top:1rem; left:1.4rem; color:rgba(255,255,255,.25); font:700 clamp(4.5rem,10vw,8rem)/1 'Poppins',sans-serif; letter-spacing:-.08em; }
+.admission-art > .sd-icon { z-index:1; width:3.5rem; height:3.5rem; color:var(--brand-yellow); }
+.admission-art__label { position:absolute; right:1.3rem; bottom:1.1rem; font-size:.75rem; font-weight:800; letter-spacing:.16em; text-align:right; }
+@media (max-width:700px) { .admission-card { grid-template-columns:1fr; gap:1.4rem; min-height:0; padding:1.4rem; border-radius:22px; } .admission-steps { display:grid; gap:.6rem; font-size:.9rem; } .admission-art { min-height:180px; } }
 .curriculum { padding:clamp(5rem,9vw,8rem) 0; background:#fff; }
 .curriculum-head { display:flex; align-items:flex-end; justify-content:space-between; gap:2rem; margin-bottom:2rem; }
 .curriculum-head .section-title { margin:.65rem 0 0; }
